@@ -1,0 +1,99 @@
+{
+  "name": "Timur Azizov",
+  "position": "Product Designer",
+  "avatar": "img/me.png",
+  "telephone": "+7 (952) 159 00 68",
+  "gmail": "timurealwork@gmail.com",
+  "telegram": "https://t.me/timureal/",
+  "sectionTitles": {
+    "about": "About Me",
+    "experience": "Work Experience",
+    "sideProjects": "Side Projects",
+    "education": "Education",
+    "courses": "Courses",
+    "languages": "Languages",
+    "contact": "Contacts",
+    "skills": "Skills"
+  },
+  "Experience": [
+    {
+      "period": "Sep 2024 — May 2025",
+      "role": "UX Manager at Torfoprodukt",
+      "roledescription": "B2B company specializing in the production of organo-mineral fertilizers.",
+      "link": "https://torfpro.ru",
+      "description": "Responsibilities:\n– Conducted offline user interviews;\n– Oversaw the redesign of the website and printed catalog;\n– Participated in product meetings and ensured final interface compliance with business goals, communicated with development;\n– Supervised catalog redesign and preparation of materials for exhibitions.\nAchievements:\n– Initiated website redesign and justified the need for custom development;\n– Segmented target audience into 3 groups, created CJMs for each;\n– Supervised contractor designer: reviewed wireframes, layouts, and component logic;\n– Eliminated outdated printed materials, reduced marketing department workload;\n– Completed 2 iterations of wireframe revisions to meet business requirements;\n– Standardized material preparation processes with checklists."
+    },
+    {
+      "period": "Feb 2025 — Apr 2025",
+      "role": "UX/UI Designer at OpyatRemont",
+      "link": "https://opyat-remont.ru",
+      "description": "A service for organizing renovation processes for contractors and clients. Users can track materials, store receipts and documents, references, and project files.\nResponsibilities:\n– Designed user flows → discussed and aligned with product manager;\n– Created wireframes and high‑fidelity layouts within the design system;\n– Documented CJMs, layouts, component behavior, links, and logic inside the knowledge base;\n– Conducted design reviews and monitored implementation;\nTools: Figma, Weeek, design system, CJM."
+    },
+    {
+      "period": "Mar 2023 — Aug 2024",
+      "role": "Communication Designer at MDA",
+      "link": "mda-company.ru/",
+      "description": "Worked in the marketing team on visual communications and promotion.\nCreated creatives, branding materials, and supported partnership activities.\nAchievements:\n– Followers: 6200 → 7300\n– Engagement Rate: 0.5% → 1.7%\n– Avg reactions: 5 → 17\n– Post views: 1800 → 2200\nAdditionally:\n– Introduced a new format in the Telegram channel;\n– Organized 2 collaborations with a blogger and a local brand;\n– Supported the opening of a new office.\nTools: Bitrix24, Figma, Photoshop, Illustrator, After Effects, Premiere Pro, AI tools."
+    }
+  ],
+  "sideProjects": [],
+  "skills": [
+    {
+      "group": "Tools",
+      "items": ["Figma", "Photoshop"]
+    },
+    {
+      "group": "Methodologies",
+      "items": ["UX Research", "CJM", "JTBD", "Prototyping"]
+    },
+    {
+      "group": "Other",
+      "items": ["AI Tools", "Design Systems"]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Russian",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "B2"
+    }
+  ],
+  "about": {
+    "text": "Hi! I'm a product designer. I design complex interfaces based on user needs and business goals, conduct research, and work with metrics. I take responsibility for my work, constantly develop my skills, and always improve.",
+    "Telegram": "https://t.me/timureal",
+    "Portfolio": "https://timureal.framer.ai/"
+  },
+  "higheducation": [
+    {
+      "year": "2020 — 2024",
+      "title": "Tomsk Industrial College",
+      "location": "Vocational Secondary Education",
+      "link": ""
+    }
+  ],
+  "courses": [
+    {
+      "year": "2025",
+      "title": "Product Practice",
+      "link": "https://t.me/product_practic"
+    },
+    {
+      "year": "2025",
+      "title": "Product Camp",
+      "link": "https://helper.io"
+    },
+    {
+      "year": "2024",
+      "title": "UX/UI Designer: From Zero to Middle+",
+      "link": "https://uprock.ru"
+    },
+    {
+      "year": "2024",
+      "title": "Basics of Product Design",
+      "link": "https://formfactor.ru"
+    }
+  ]
+}

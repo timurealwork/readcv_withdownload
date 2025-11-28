@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timur Azizov — CV</title>
+
+  <style>
+    /* CSS Variables from Figma */
+    :root {
+      --grey1: #111111;
+      --grey2: #555555;
+      --grey3: #999999;
+      --wash2: #f6f6f6;
+      --backgroundcolor: #ffffff;
+      --contentpaddinghorizontal: 48px;
+      --contentpaddingvertical: 72px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--backgroundcolor);
+      color: var(--grey1);
+      font-family: 'Golos Text', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    /* Typography from Figma */
+    /* p – body text */
+    p {
+      font-family: 'Golos Text', sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 1.6;
+      letter-spacing: 0.021px;
+      color: var(--grey2);
+      margin: 0;
+    }
+    
+    /* h3 – section headers */
+    h3 {
+      font-family: 'Golos Text', sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 26px;
+      letter-spacing: 0.021px;
+      color: var(--grey1);
+      margin: 0;
+    }
+    
+    /* h2 – name */
+    h2 {
+      font-family: 'Golos Text', sans-serif;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 26px;
+      letter-spacing: -0.1px;
+      color: var(--grey1);
+      margin: 0;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 0 var(--contentpaddinghorizontal);
+      box-sizing: border-box;
+    }
+
+    .content {
+      padding: var(--contentpaddingvertical) 0;
+      width: 100%;
+    }
+    
+    /* Profile Header */
+    .profile-header {
+      width: 100%;
+      margin-bottom: 0;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 0;
+    }
+
+    .avatar {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .header-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1 0 0;
+    }
+
+    .header-info h2 {
+      font-size: 20px;
+      line-height: 26px;
+      letter-spacing: -0.1px;
+      color: var(--grey1);
+      margin: 0;
+    }
+
+    .header-info .position {
+      font-size: 14px;
+      line-height: 1.6;
+      letter-spacing: 0.021px;
+      color: var(--grey2);
+      margin: 0;
+    }
+
+    .website-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #ECF4FD;
+      border-radius: 12px;
+      padding: 1.8px 10px 3px 10px;
+      height: 24px;
+      box-sizing: border-box;
+      width: min-content;
+      text-decoration: none;
+    }
+
+    .website-badge p {
+      font-size: 12px;
+      line-height: 1;
+      color: #4091EE;
+      white-space: nowrap;
+    }
+
+    /* About Section */
+    .about-section {
+      padding-top: 48px;
+      width: 100%;
+      page-break-inside: avoid;
+    }
+
+    .about-section h3 {
+      height: 26px;
+      line-height: 26px;
+      margin-bottom: 16px;
+    }
+
+    .about-section p {
+      line-height: 1.6;
+      color: var(--grey2);
+    }
+
+    /* Section Styles */
+    .section {
+      padding-top: 32px;
+      width: 100%;
+      page-break-inside: auto;
+    }
+
+    .section h3 {
+      margin-bottom: 16px;
+      text-align: left;
+      width: 100%;
+      page-break-after: avoid;
+    }
+
+    /* Item Styles */
+    .item {
+      display: flex;
+      align-items: flex-start;
+      width: 100%;
+      page-break-inside: auto;
+    }
+
+    .item:first-child {
+      padding-top: 0;
+    }
+
+    .item:not(:first-child) {
+      padding-top: 24px;
+    }
+
+    .item-date {
+      width: 88.5px;
+      padding-right: 36px;
+      flex-shrink: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      letter-spacing: 0.021px;
+      color: var(--grey3);
+    }
+
+    .item-content {
+      flex: 1 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      padding-bottom: 12px;
+    }
+
+    .item-content p {
+      line-height: 1.6;
+      color: var(--grey1);
+      margin: 0;
+    }
+
+    .item-content .meta {
+      color: var(--grey2);
+      padding-top: 0;
+      padding-bottom: 8px;
+    }
+
+    .item-content .description {
+      color: var(--grey2);
+      padding-top: 0;
+    }
+
+    .item-link {
+      text-decoration: none;
+      color: var(--grey1);
+      font-weight: 400;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .item-link:hover {
+      text-decoration: underline;
+    }
+
+    .item-link::after {
+      content: "";
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      background-image: url("data:image/svg+xml;utf8,<svg width='12' height='12' viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M3.5 3C3.22386 3 3 3.22386 3 3.5C3 3.77614 3.22386 4 3.5 4V3ZM8.5 3.5H9C9 3.22386 8.77614 3 8.5 3V3.5ZM8 8.5C8 8.77614 8.22386 9 8.5 9C8.77614 9 9 8.77714 9 8.5H8ZM2.64645 8.64645C2.45118 8.84171 2.45118 9.15829 2.64645 9.35355C2.84171 9.54882 3.15829 9.54882 3.35355 9.35355L2.64645 8.64645ZM3.5 4H8.5V3H3.5V4ZM8 3.5V8.5H9V3.5H8ZM8.14645 3.14645L2.64645 8.64645L3.35355 9.35355L8.85355 3.85355L8.14645 3.14645Z' fill='%23111'/></svg>");
+      background-size: contain;
+      background-repeat: no-repeat;
+      flex-shrink: 0;
+    }
+
+    /* Attachments (images) */
+    .attachments {
+      display: flex;
+      gap: 8px;
+      margin-top: 0;
+      overflow-x: auto;
+      width: 415px;
+    }
+
+    .attachment {
+      width: 160px;
+      height: 90px;
+      border-radius: 8px;
+      border: 1px solid #e5e5e5;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .attachment img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    /* Contact Items */
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      padding: 0;
+      width: 100%;
+      page-break-inside: avoid;
+    }
+
+    .contact-item:first-child {
+      padding-top: 0;
+    }
+
+    .contact-item:not(:first-child) {
+      padding-top: 24px;
+    }
+
+    .contact-platform {
+      width: 88.5px;
+      padding-right: 36px;
+      flex-shrink: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      letter-spacing: 0.021px;
+      color: var(--grey3);
+    }
+
+    .contact-link {
+      flex: 1 0 0;
+      font-size: 14px;
+      line-height: 1.6;
+      letter-spacing: 0.021px;
+      color: var(--grey1);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    .contact-link::after {
+      content: "";
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      background-image: url("data:image/svg+xml;utf8,<svg width='12' height='12' viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M3.5 3C3.22386 3 3 3.22386 3 3.5C3 3.77614 3.22386 4 3.5 4V3ZM8.5 3.5H9C9 3.22386 8.77614 3 8.5 3V3.5ZM8 8.5C8 8.77614 8.22386 9 8.5 9C8.77614 9 9 8.77714 9 8.5H8ZM2.64645 8.64645C2.45118 8.84171 2.45118 9.15829 2.64645 9.35355C2.84171 9.54882 3.15829 9.54882 3.35355 9.35355L2.64645 8.64645ZM3.5 4H8.5V3H3.5V4ZM8 3.5V8.5H9V3.5H8ZM8.14645 3.14645L2.64645 8.64645L3.35355 9.35355L8.85355 3.85355L8.14645 3.14645Z' fill='%23111'/></svg>");
+      background-size: contain;
+      background-repeat: no-repeat;
+      flex-shrink: 0;
+    }
+
+    /* Fixed Action Buttons */
+    .action-buttons {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      background: white;
+      padding: 8px;
+      border-radius: 40px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+    }
+
+    .action-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      cursor: pointer;
+      font-family: 'Golos Text', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .action-btn-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #f6f6f6;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .action-btn-icon:hover {
+      background: #e8e8e8;
+    }
+
+    .action-btn-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .action-btn-download {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: #4091EE;
+      color: white;
+      border-radius: 48px;
+      border: none;
+      font-size: 14px;
+    }
+
+    .action-btn-download:hover {
+      background: #2d7cd6;
+    }
+
+    .action-btn-download svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* Toast notification */
+    .toast {
+      position: fixed;
+      bottom: 120px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 24px;
+      font-size: 14px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      z-index: 1001;
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    /* Print Styles */
+    @media print {
+      @page {
+        size: A4;
+        margin: 10mm;
+      }
+      
+      body {
+        background: white;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .container {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+      }
+      
+      .content {
+        padding: 6px 0 12px 0 !important;
+      }
+      
+      .profile-header {
+        margin-bottom: 0 !important;
+      }
+      
+      #about-text-wrapper {
+        padding-top: 12px !important;
+        margin-bottom: 0 !important;
+      }
+      
+      .section {
+        padding-top: 18px !important;
+        page-break-inside: auto;
+      }
+      
+      .section h3 {
+        page-break-after: avoid;
+      }
+      
+      .item:not(:first-child),
+      .contact-item:not(:first-child) {
+        padding-top: 10px !important;
+      }
+      
+      .action-buttons {
+        display: none !important;
+      }
+      
+      .toast {
+        display: none !important;
+      }
+      
+      .container > div[style*="text-align: center"] {
+        padding: 16px 0 20px 0 !important;
+      }
+      
+      .item {
+        page-break-inside: auto;
+      }
+      
+      .contact-item,
+      .profile-header {
+        page-break-inside: avoid;
+      }
+      
+      /* Languages inline for print */
+      #languages-section-wrapper .section h3 {
+        display: inline !important;
+        margin-right: 8px !important;
+      }
+      
+      #languages-section {
+        display: inline !important;
+      }
+      
+      #languages-section .contact-item {
+        display: inline !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      
+      #languages-section .contact-item::after {
+        content: ", ";
+        display: inline !important;
+      }
+      
+      #languages-section .contact-item:last-child::after {
+        content: "" !important;
+      }
+      
+      #languages-section .contact-platform {
+        display: inline !important;
+        width: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      
+      #languages-section .contact-platform::after {
+        content: " — " !important;
+        display: inline !important;
+      }
+      
+      #languages-section .contact-item > div:last-child {
+        display: inline !important;
+        width: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      
+      /* Ensure links are visible */
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      
+      /* Ensure images print */
+      img {
+        max-width: 100%;
+        page-break-inside: avoid;
+      }
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 768px) {
+      :root {
+        --contentpaddinghorizontal: 24px;
+        --contentpaddingvertical: 24px;
+      }
+
+      .item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .item-date {
+        width: 100%;
+        padding-right: 0;
+        padding-bottom: 0;
+      }
+
+      .item-content {
+        width: 100%;
+        padding-top: 0;
+      }
+
+      .attachments {
+        width: 100%;
+      }
+
+      .contact-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .contact-platform {
+        width: 100%;
+        padding-right: 0;
+        padding-bottom: 0;
+      }
+
+      .contact-link {
+        width: 100%;
+        padding-top: 0;
+      }
+
+      .action-buttons {
+        bottom: 20px;
+        padding: 8px;
+        gap: 8px;
+      }
+
+      .action-btn-icon {
+        width: 40px;
+        height: 40px;
+      }
+
+      .action-btn-icon svg {
+        width: 16px;
+        height: 16px;
+      }
+
+      .action-btn-download {
+        padding: 10px 20px;
+        font-size: 13px;
+      }
+
+      .action-btn-download svg {
+        width: 16px;
+        height: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <!-- Profile Header -->
+      <div class="profile-header">
+        <div class="header">
+          <img src="img/me.png" alt="" class="avatar" id="avatar" />
+          <div class="header-info">
+            <h2 id="name-field">Имя</h2>
+            <p class="position" id="position-field">Должность</p>
+            <a href="#" class="website-badge" id="website-badge" style="display: none;" target="_blank" rel="noopener noreferrer">
+              <p id="website-text"></p>
+            </a>
+          </div>
+        </div>
+        <!-- About text (moved here from About section) -->
+        <div style="padding-top: 24px; width: 100%;" id="about-text-wrapper">
+          <p id="about-text" style="line-height: 1.6; color: var(--grey2); margin-bottom: 0;"></p>
+        </div>
+      </div>
+
+      <!-- Work Experience -->
+      <div class="section">
+        <h3 id="experience-section-title">Work Experience</h3>
+        <div id="experience-section"></div>
+      </div>
+
+      <!-- Side Projects -->
+      <div class="section" id="projects-section-wrapper" style="display: none;">
+        <h3 id="sideProjects-section-title">Side Projects</h3>
+        <div id="projects-section"></div>
+      </div>
+
+      <!-- Education -->
+      <div class="section" id="education-section-wrapper" style="display: none;">
+        <h3 id="education-section-title">Education</h3>
+        <div id="education-section"></div>
+      </div>
+
+      <!-- Courses -->
+      <div class="section" id="courses-section-wrapper" style="display: none;">
+        <h3 id="courses-section-title">Courses</h3>
+        <div id="courses-section"></div>
+      </div>
+
+      <!-- Languages -->
+      <div class="section" id="languages-section-wrapper" style="display: none;">
+        <h3 id="languages-section-title">Языки</h3>
+        <div id="languages-section"></div>
+      </div>
+
+      <!-- Contact -->
+      <div class="section" id="contact-section-wrapper" style="display: none;">
+        <h3 id="contact-section-title">Contact</h3>
+        <div id="contact-section"></div>
+      </div>
+
+      <!-- Skills (two-column format like Languages) -->
+      <div class="section" id="skills-section-wrapper" style="display: none;">
+        <h3 id="skills-section-title">Навыки</h3>
+        <div id="skills-section"></div>
+      </div>
+    </div>
+    
+    <!-- Footer -->
+    <div style="text-align: center; padding: 40px 0 100px 0; color: #555555; font-size: 14px;">
+      Обновлено в ноябре 2025
+    </div>
+  </div>
+
+  <!-- Fixed Action Buttons -->
+  <div class="action-buttons">
+    <button class="action-btn action-btn-icon" onclick="copyLink()" title="Копировать ссылку">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 13C10.4295 13.5741 10.9774 14.0491 11.6066 14.3929C12.2357 14.7367 12.9315 14.9411 13.6467 14.9923C14.3618 15.0435 15.0796 14.9403 15.7513 14.6897C16.4231 14.4392 17.0331 14.047 17.54 13.54L20.54 10.54C21.4508 9.59695 21.9548 8.33394 21.9434 7.02296C21.932 5.71198 21.4061 4.45791 20.4791 3.53087C19.5521 2.60383 18.298 2.07799 16.987 2.0666C15.676 2.0552 14.413 2.55918 13.47 3.46997L11.75 5.17997" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M14 11C13.5705 10.4259 13.0226 9.95083 12.3934 9.60707C11.7642 9.26331 11.0685 9.05889 10.3533 9.00768C9.63816 8.95646 8.92037 9.05965 8.24861 9.31023C7.57685 9.5608 6.96684 9.95303 6.45996 10.46L3.45996 13.46C2.54917 14.403 2.04519 15.666 2.05659 16.977C2.06798 18.288 2.59382 19.5421 3.52086 20.4691C4.4479 21.3961 5.70197 21.922 7.01295 21.9334C8.32393 21.9448 9.58694 21.4408 10.53 20.53L12.24 18.82" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <button class="action-btn action-btn-download" onclick="downloadPDF()" title="Скачать PDF" id="download-btn">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M7 10L12 15L17 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 15V3" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span id="download-text">Скачать</span>
+    </button>
+    <button class="action-btn action-btn-icon" onclick="toggleLanguage()" title="Переключить язык" id="lang-btn">
+      <span style="font-size: 14px; font-weight: 500;">EN</span>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+  <script>
+    // Copy link to clipboard
+    function copyLink() {
+      const url = window.location.href;
+      navigator.clipboard.writeText(url).then(() => {
+        showToast('Ссылка скопирована');
+      }).catch(err => {
+        console.error('Failed to copy:', err);
+        showToast('Ошибка копирования');
+      });
+    }
+
+    // Download PDF using browser print (creates PDF with selectable text)
+    function downloadPDF() {
+      window.print();
+    }
+
+
+    // Show toast notification
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
